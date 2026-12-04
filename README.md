@@ -68,9 +68,8 @@ I enjoy building AI-powered applications, intelligent agents, and practical soft
 
 </div>
 
-<!-- Activity Graph -->
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Parth2619&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Parth2619&theme=tokyonight&utcOffset=5.5" />
 </div>
 
 ## `contributions` — Contribution Activity
