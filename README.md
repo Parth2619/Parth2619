@@ -60,25 +60,24 @@ I enjoy building AI-powered applications, intelligent agents, and practical soft
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Parth2619&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Parth2619&theme=tokyonight" width="100%" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parth2619&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Parth2619&theme=tokyonight&hide_border=true" />
 
-<br/>
+</div>
 
+<!-- Activity Graph -->
+<div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Parth2619&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
 </div>
 
 ## `contributions` — Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Parth2619/Parth2619/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/Parth2619/Parth2619/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
