@@ -83,8 +83,6 @@ I enjoy building AI-powered applications, intelligent agents, and practical soft
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C2BD9,100:0D1117&height=100&section=footer" width="100%" />
-
-**Building. Learning. Improving.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C2BD9,100:0D1117&height=150&section=footer&text=Building.%20Learning.%20Improving.&fontSize=24&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 </div>
