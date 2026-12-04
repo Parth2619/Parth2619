@@ -225,3 +225,14 @@ I'm always interested in discussing AI engineering, Agentic AI, machine learning
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,45:252B72,100:783BCE&height=110&section=footer" width="100%"/>
 
 </div>
+
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Parth2619/Parth2619/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="Contribution Snake Animation"
+  />
+</div>
