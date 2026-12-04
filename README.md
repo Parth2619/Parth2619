@@ -64,13 +64,12 @@ I enjoy building AI-powered applications, intelligent agents, and practical soft
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Parth2619&theme=tokyonight&hide_border=true" />
-
 </div>
-
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Parth2619&theme=tokyonight&utcOffset=5.5" />
+  <img src="https://streak-stats.demolab.com?user=Parth2619&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Parth2619&theme=tokyonight&utcOffset=5.5" height="180" />
 </div>
+
 
 ## `contributions` — Contribution Activity
 
